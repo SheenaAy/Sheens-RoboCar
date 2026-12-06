@@ -1,0 +1,44 @@
+# ==========================================
+# Arduino IDE & Arduino CLI Build Artifacts
+# ==========================================
+build/
+*.hex
+*.elf
+*.bin
+*.eep
+*.lst
+*.sym
+*.lss
+*.map
+*.d
+*.o
+*.a
+
+# ==========================================
+# PlatformIO (for Phase 2 ESP32 migration)
+# ==========================================
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch
+
+# ==========================================
+# Python / Raspberry Pi (for Phase 3)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# ==========================================
+# OS & Editor Temporary Files
+# ==========================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
