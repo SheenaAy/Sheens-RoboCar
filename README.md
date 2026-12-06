@@ -1,5 +1,5 @@
 # Sheens-RoboCar
-RoboCar 3 phase project
+RoboCar - A 3-phase project
 
 # Autonomous 4-Channel IR Line-Following Robot (Phase 1)
 
